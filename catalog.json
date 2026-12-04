@@ -1,0 +1,180 @@
+{
+  "demo": true,
+  "series": [
+    {
+      "id": "letter",
+      "title": {
+        "ru": "Письмо в полночь",
+        "uz": "Yarim tundagi xat"
+      },
+      "genre": {
+        "ru": "Мистика",
+        "uz": "Sirli hikoya"
+      },
+      "poster": "./media/letter-1.jpg",
+      "episodes": [
+        {
+          "id": "letter-1",
+          "title": {
+            "ru": "Последний трамвай",
+            "uz": "So‘nggi tramvay"
+          },
+          "description": {
+            "ru": "Кондуктор находит конверт со своим именем в пустом трамвае.",
+            "uz": "Konduktor bo‘sh tramvayda o‘z ismi yozilgan konvertni topadi."
+          },
+          "duration": 60,
+          "video": "./media/letter-1.webm",
+          "poster": "./media/letter-1.jpg",
+          "silent": true,
+          "subtitles": [
+            {
+              "start": 2,
+              "end": 12,
+              "text": {
+                "ru": "Я вёл последний трамвай домой.",
+                "uz": "Men so‘nggi tramvayni depoga olib ketayotgan edim."
+              }
+            },
+            {
+              "start": 16,
+              "end": 26,
+              "text": {
+                "ru": "На заднем сиденье лежало письмо. На конверте было моё имя.",
+                "uz": "Orqa o‘rindiqda xat yotardi. Konvertga mening ismim yozilgan edi."
+              }
+            },
+            {
+              "start": 31,
+              "end": 41,
+              "text": {
+                "ru": "«На следующей остановке не открывай двери».",
+                "uz": "«Keyingi bekatda eshiklarni ochma»."
+              }
+            },
+            {
+              "start": 46,
+              "end": 56,
+              "text": {
+                "ru": "Когда трамвай остановился, снаружи постучали. Моим голосом попросили открыть.",
+                "uz": "Tramvay to‘xtagach, tashqaridan taqillatishdi. Mening ovozim bilan eshikni ochishni so‘rashdi."
+              }
+            }
+          ]
+        },
+        {
+          "id": "letter-2",
+          "title": {
+            "ru": "За стеклом",
+            "uz": "Oyna ortida"
+          },
+          "description": {
+            "ru": "За дверью трамвая стоит человек, которого кондуктор узнаёт.",
+            "uz": "Tramvay eshigi ortida konduktorga tanish odam turibdi."
+          },
+          "duration": 60,
+          "video": "./media/letter-2.webm",
+          "poster": "./media/letter-2.jpg",
+          "silent": true,
+          "subtitles": [
+            {
+              "start": 2,
+              "end": 12,
+              "text": {
+                "ru": "За стеклом стоял я. Только на двадцать лет старше.",
+                "uz": "Oyna ortida o‘zim turardim. Faqat yigirma yoshga qarigan edim."
+              }
+            },
+            {
+              "start": 16,
+              "end": 26,
+              "text": {
+                "ru": "Он прижал к двери фотографию. На ней я сидел за семейным столом.",
+                "uz": "U eshikka suratni bosdi. Unda men oilam bilan dasturxon atrofida o‘tirardim."
+              }
+            },
+            {
+              "start": 31,
+              "end": 41,
+              "text": {
+                "ru": "Я проехал мимо. На рассвете вернулся на эту остановку.",
+                "uz": "Men o‘tib ketdim. Tongda o‘sha bekatga qaytdim."
+              }
+            },
+            {
+              "start": 46,
+              "end": 56,
+              "text": {
+                "ru": "Скамейка была пустой. На ней лежала моя фотография.",
+                "uz": "Skameyka bo‘sh edi. Uning ustida mening suratim yotardi."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roof",
+      "title": {
+        "ru": "Сад на крыше",
+        "uz": "Tomdagi bog‘"
+      },
+      "genre": {
+        "ru": "Семейная драма",
+        "uz": "Oilaviy drama"
+      },
+      "poster": "./media/roof-1.jpg",
+      "episodes": [
+        {
+          "id": "roof-1",
+          "title": {
+            "ru": "Горшок у двери",
+            "uz": "Eshik yonidagi tuvak"
+          },
+          "description": {
+            "ru": "Уезжая из родного дома, Лола находит на крыше сюрприз от бабушки.",
+            "uz": "Bolalik uyidan ketayotgan Lola tomda buvisidan qolgan sovg‘ani topadi."
+          },
+          "duration": 60,
+          "video": "./media/roof-1.webm",
+          "poster": "./media/roof-1.jpg",
+          "silent": true,
+          "subtitles": [
+            {
+              "start": 2,
+              "end": 12,
+              "text": {
+                "ru": "Завтра я уезжаю. Сегодня последний раз поднимаюсь на крышу.",
+                "uz": "Ertaga ketaman. Bugun tomga oxirgi marta chiqyapman."
+              }
+            },
+            {
+              "start": 16,
+              "end": 26,
+              "text": {
+                "ru": "У двери стоял горшок, который мы с бабушкой расписали вместе.",
+                "uz": "Eshik yonida buvim bilan birga bo‘yagan tuvagimiz turardi."
+              }
+            },
+            {
+              "start": 31,
+              "end": 41,
+              "text": {
+                "ru": "Под горшком была записка. «Посади там, где захочется остаться».",
+                "uz": "Tuvak ostida yozuv bor edi. «Qolging kelgan joyga ek»."
+              }
+            },
+            {
+              "start": 46,
+              "end": 56,
+              "text": {
+                "ru": "Я ещё не знала, где захочу остаться. Но горшок взяла с собой.",
+                "uz": "Qayerda qolishni istashimni hali bilmasdim. Lekin tuvakni o‘zim bilan oldim."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
