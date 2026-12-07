@@ -24,9 +24,9 @@
             "uz": "Konduktor bo‘sh tramvayda o‘z ismi yozilgan konvertni topadi."
           },
           "duration": 60,
-          "video": "./media/letter-1.webm",
+          "video": "./media/letter-1-ru.mp4",
           "poster": "./media/letter-1.jpg",
-          "silent": true,
+          "silent": false,
           "subtitles": [
             {
               "start": 2,
@@ -60,7 +60,11 @@
                 "uz": "Tramvay to‘xtagach, tashqaridan taqillatishdi. Mening ovozim bilan eshikni ochishni so‘rashdi."
               }
             }
-          ]
+          ],
+          "audio": {
+            "ru": "./media/letter-1-ru.mp4",
+            "uz": "./media/letter-1-uz.mp4"
+          }
         },
         {
           "id": "letter-2",
@@ -73,9 +77,9 @@
             "uz": "Tramvay eshigi ortida konduktorga tanish odam turibdi."
           },
           "duration": 60,
-          "video": "./media/letter-2.webm",
+          "video": "./media/letter-2-ru.mp4",
           "poster": "./media/letter-2.jpg",
-          "silent": true,
+          "silent": false,
           "subtitles": [
             {
               "start": 2,
@@ -109,7 +113,11 @@
                 "uz": "Skameyka bo‘sh edi. Uning ustida mening suratim yotardi."
               }
             }
-          ]
+          ],
+          "audio": {
+            "ru": "./media/letter-2-ru.mp4",
+            "uz": "./media/letter-2-uz.mp4"
+          }
         }
       ]
     },
@@ -136,9 +144,9 @@
             "uz": "Bolalik uyidan ketayotgan Lola tomda buvisidan qolgan sovg‘ani topadi."
           },
           "duration": 60,
-          "video": "./media/roof-1.webm",
+          "video": "./media/roof-1-ru.mp4",
           "poster": "./media/roof-1.jpg",
-          "silent": true,
+          "silent": false,
           "subtitles": [
             {
               "start": 2,
@@ -172,7 +180,11 @@
                 "uz": "Qayerda qolishni istashimni hali bilmasdim. Lekin tuvakni o‘zim bilan oldim."
               }
             }
-          ]
+          ],
+          "audio": {
+            "ru": "./media/roof-1-ru.mp4",
+            "uz": "./media/roof-1-uz.mp4"
+          }
         }
       ]
     }
