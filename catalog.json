@@ -118,6 +118,213 @@
             "ru": "./media/letter-2-ru.mp4",
             "uz": "./media/letter-2-uz.mp4"
           }
+        },
+        {
+          "id": "letter-3",
+          "title": {
+            "ru": "Обратная сторона",
+            "uz": "Orqa tomoni"
+          },
+          "description": {
+            "ru": "На обороте фотографии — почерк кондуктора и указание, которое спорит с первым письмом.",
+            "uz": "Surat orqasida konduktorning o‘z yozuvi va birinchi xatga zid ko‘rsatma bor."
+          },
+          "duration": 60,
+          "video": "./media/letter-3.mp4",
+          "poster": "./media/letter-3.jpg",
+          "silent": false,
+          "subtitles": [
+            {
+              "start": 0,
+              "end": 3,
+              "text": {
+                "ru": "Это мой почерк.",
+                "uz": "Bu mening yozuvim."
+              }
+            },
+            {
+              "start": 4,
+              "end": 14,
+              "text": {
+                "ru": "Я сравнил с путевым листом. Те же буквы, тот же наклон.",
+                "uz": "Yo‘l varaqasi bilan solishtirdim. Harflar ham, qiyaligi ham bir xil."
+              }
+            },
+            {
+              "start": 16,
+              "end": 26,
+              "text": {
+                "ru": "На снимке рядом со мной сидела Мадина. Дочь не звонит мне шесть лет.",
+                "uz": "Suratda yonimda Madina o‘tirardi. Qizim olti yildan beri qo‘ng‘iroq qilmaydi."
+              }
+            },
+            {
+              "start": 30,
+              "end": 41,
+              "text": {
+                "ru": "На обороте: «Завтра, 23:40, „Старый базар“. Открой двери».",
+                "uz": "Orqasida: «Ertaga, 23:40, „Eski bozor“. Eshiklarni och»."
+              }
+            },
+            {
+              "start": 45,
+              "end": 55,
+              "text": {
+                "ru": "Первое письмо просило не открывать. Кто-то из них лжёт.",
+                "uz": "Birinchi xat ochmaslikni so‘ragan edi. Ulardan biri yolg‘on gapiryapti."
+              }
+            },
+            {
+              "start": 56,
+              "end": 60,
+              "text": {
+                "ru": "В шкафчике лежал третий конверт: «Надпись на фото писал не я».",
+                "uz": "Shkafimda uchinchi konvert yotardi: «Suratdagi yozuvni men yozmaganman»."
+              }
+            }
+          ],
+          "audio": {
+            "ru": "./media/letter-3.mp4",
+            "uz": "./media/letter-3.mp4"
+          }
+        },
+        {
+          "id": "letter-4",
+          "title": {
+            "ru": "Последний пассажир",
+            "uz": "So‘nggi yo‘lovchi"
+          },
+          "description": {
+            "ru": "В 23:40 в дверь трамвая стучит дочь, которую кондуктор не видел шесть лет.",
+            "uz": "Soat 23:40 da tramvay eshigini konduktor olti yildan beri ko‘rmagan qizi taqillatadi."
+          },
+          "duration": 60,
+          "video": "./media/letter-4.mp4",
+          "poster": "./media/letter-4.jpg",
+          "silent": false,
+          "subtitles": [
+            {
+              "start": 0,
+              "end": 3,
+              "text": {
+                "ru": "Папа, открой!",
+                "uz": "Dada, och!"
+              }
+            },
+            {
+              "start": 4,
+              "end": 14,
+              "text": {
+                "ru": "На остановке стояла Мадина. Мокрая, без сумки.",
+                "uz": "Bekatda Madina turardi. Ho‘l, sumkasiz."
+              }
+            },
+            {
+              "start": 16,
+              "end": 26,
+              "text": {
+                "ru": "Я держал палец на кнопке. Два письма. Две правды.",
+                "uz": "Barmog‘im tugmada edi. Ikki xat. Ikki haqiqat."
+              }
+            },
+            {
+              "start": 30,
+              "end": 41,
+              "text": {
+                "ru": "— Я опоздала на последний. Пожалуйста.",
+                "uz": "— Oxirgisiga kechikdim. Iltimos."
+              }
+            },
+            {
+              "start": 45,
+              "end": 55,
+              "text": {
+                "ru": "В зеркале я увидел, что салон уже не пустой.",
+                "uz": "Ko‘zguda salon endi bo‘sh emasligini ko‘rdim."
+              }
+            },
+            {
+              "start": 56,
+              "end": 60,
+              "text": {
+                "ru": "Он покачал головой: «Не открывай».",
+                "uz": "U bosh chayqadi: «Ochma»."
+              }
+            }
+          ],
+          "audio": {
+            "ru": "./media/letter-4.mp4",
+            "uz": "./media/letter-4.mp4"
+          }
+        },
+        {
+          "id": "letter-5",
+          "title": {
+            "ru": "Открытые двери",
+            "uz": "Ochiq eshiklar"
+          },
+          "description": {
+            "ru": "Кондуктор открывает двери вопреки предупреждению. Следующее письмо адресовано уже не ему.",
+            "uz": "Konduktor ogohlantirishga qaramay eshiklarni ochadi. Navbatdagi xat endi unga emas."
+          },
+          "duration": 60,
+          "video": "./media/letter-5.mp4",
+          "poster": "./media/letter-5.jpg",
+          "silent": false,
+          "subtitles": [
+            {
+              "start": 0,
+              "end": 3,
+              "text": {
+                "ru": "Я уже открывал эти двери.",
+                "uz": "Bu eshiklarni men bir marta ochganman."
+              }
+            },
+            {
+              "start": 4,
+              "end": 14,
+              "text": {
+                "ru": "— Открыл — и с той ночи она со мной не говорит.",
+                "uz": "— Ochdim — o‘sha kechadan beri u men bilan gaplashmaydi."
+              }
+            },
+            {
+              "start": 16,
+              "end": 26,
+              "text": {
+                "ru": "Но на фото мы сидели за одним столом. Значит, можно иначе.",
+                "uz": "Lekin suratda biz bir dasturxonda o‘tirardik. Demak, boshqacha bo‘lishi mumkin."
+              }
+            },
+            {
+              "start": 30,
+              "end": 41,
+              "text": {
+                "ru": "Я нажал кнопку. Мадина вошла и обняла меня.",
+                "uz": "Tugmani bosdim. Madina kirib, meni quchoqladi."
+              }
+            },
+            {
+              "start": 45,
+              "end": 55,
+              "text": {
+                "ru": "Старик исчез. На его месте лежал конверт.",
+                "uz": "Chol g‘oyib bo‘ldi. Uning o‘rnida konvert yotardi."
+              }
+            },
+            {
+              "start": 56,
+              "end": 60,
+              "text": {
+                "ru": "На конверте было её имя: «Мадина, не садись в последний трамвай».",
+                "uz": "Konvertda uning ismi bor edi: «Madina, so‘nggi tramvayga chiqma»."
+              }
+            }
+          ],
+          "audio": {
+            "ru": "./media/letter-5.mp4",
+            "uz": "./media/letter-5.mp4"
+          }
         }
       ]
     },

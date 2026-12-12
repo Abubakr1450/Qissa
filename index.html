@@ -28,6 +28,14 @@
     <div class="stage-top"><span id="badge" class="badge"></span><span id="ep-count" class="badge"></span></div>
     <button type="button" id="toggle" class="toggle" aria-label="Воспроизвести">▶</button>
     <div id="caption" class="caption" hidden></div>
+    <div id="resume-overlay" class="overlay" hidden>
+      <button id="resume-stage" type="button" class="primary resume"></button>
+    </div>
+    <div id="finale" class="overlay" role="status" hidden>
+      <p id="finale-text" class="finale-text"></p>
+      <button id="finale-next" type="button" class="primary"></button>
+      <button id="finale-catalog" type="button" class="outline"></button>
+    </div>
     <div id="error" class="error" role="status" hidden><span id="error-text"></span><button id="retry"></button></div>
     <div class="episode-nav">
       <button id="previous" type="button" aria-label="Предыдущая серия">↑</button>
@@ -42,7 +50,7 @@
     <div class="episode-actions"><button id="episodes" class="outline" type="button"></button><button id="voice" class="outline" type="button" hidden></button></div>
   </div>
 </section>
-<section id="browse" class="browse" hidden><h1 id="browse-title"></h1><p id="empty" role="status" hidden></p><details id="studio"><summary>Qissa Studio</summary><form id="studio-settings"><label><span id="server-label"></span><input id="server-url" type="url" placeholder="https://"></label><button id="connect" class="outline"></button></form><a id="add-series"></a></details><div id="grid" class="grid"></div><button id="reload" class="outline" type="button" hidden></button></section>
+<section id="browse" class="browse" hidden><button id="resume-card" type="button" class="primary resume resume-card" hidden></button><h1 id="browse-title"></h1><p id="empty" role="status" hidden></p><details id="studio"><summary>Qissa Studio</summary><form id="studio-settings"><label><span id="server-label"></span><input id="server-url" type="url" placeholder="https://"></label><button id="connect" class="outline"></button></form><a id="add-series"></a></details><div id="grid" class="grid"></div><button id="reload" class="outline" type="button" hidden></button></section>
 </main>
 <nav class="nav">
   <button id="feed-tab" type="button"><span aria-hidden="true">▷</span><span id="feed-label"></span></button>
@@ -51,5 +59,6 @@
 </nav>
 </div>
 <dialog id="picker"><form method="dialog"><button id="close" type="submit" aria-label="Закрыть">×</button></form><h2 id="picker-title"></h2><div id="picker-list"></div></dialog>
+<dialog id="report"><form method="dialog"><button type="submit" aria-label="Закрыть">×</button></form><h2>Отчёт теста / Test hisoboti</h2><pre id="report-text"></pre><div class="episode-actions"><button id="report-copy" type="button" class="outline">Скопировать</button><button id="report-reset" type="button" class="outline">Сбросить для нового зрителя</button></div></dialog>
 </body>
 </html>
